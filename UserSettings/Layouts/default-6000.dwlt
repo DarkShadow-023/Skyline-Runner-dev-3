@@ -274,8 +274,8 @@ MonoBehaviour:
     y: 0
     width: 420.80005
     height: 716.8
-  m_MinSize: {x: 275, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 276, y: 76}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 21}
   m_Panes:
   - {fileID: 21}
@@ -343,7 +343,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 43.2
+    y: 0
     width: 1536
     height: 36
   m_SerializedDataModeController:
@@ -608,8 +608,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Scene\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 264.80002
-    y: 79.200005
+    x: 265.8
+    y: 24
     width: 848.39996
     height: 450
   m_SerializedDataModeController:
@@ -1106,7 +1106,7 @@ MonoBehaviour:
   m_Rotation:
     m_Target: {x: 0.002172678, y: 0.99564135, z: -0.09045092, w: 0.023895616}
     speed: 2
-    m_Value: {x: 0.0025641515, y: 0.99529976, z: -0.09282886, w: 0.027472919}
+    m_Value: {x: 0.0021726778, y: 0.9956413, z: -0.09045091, w: 0.023895614}
   m_Size:
     m_Target: 12.124355
     speed: 2
@@ -1257,7 +1257,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 79.200005
+    y: 24
     width: 263.8
     height: 450
   m_SerializedDataModeController:
@@ -1444,7 +1444,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 555.2
+    y: 500
     width: 1114.2
     height: 214.79999
   m_SerializedDataModeController:
@@ -1495,45 +1495,41 @@ MonoBehaviour:
       m_Data: 55662
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 55414
-    - m_Data: 55416
-    - m_Data: 55418
-    - m_Data: 55420
-    - m_Data: 55422
-    - m_Data: 55424
-    - m_Data: 55426
-    - m_Data: 55428
-    - m_Data: 55430
-    - m_Data: 55432
-    - m_Data: 55434
-    - m_Data: 55436
-    - m_Data: 55438
-    - m_Data: 55440
-    - m_Data: 55442
-    - m_Data: 55444
-    - m_Data: 55446
-    - m_Data: 55448
-    - m_Data: 55450
-    - m_Data: 55452
-    - m_Data: 55454
-    - m_Data: 55456
-    - m_Data: 55458
-    - m_Data: 55460
-    - m_Data: 55462
-    - m_Data: 55464
-    - m_Data: 55466
-    - m_Data: 55468
-    - m_Data: 55470
-    - m_Data: 55472
-    - m_Data: 55474
-    - m_Data: 55476
-    - m_Data: 55478
-    - m_Data: 55480
-    - m_Data: 55482
-    - m_Data: 61252
-    - m_Data: 61460
-    - m_Data: 1000000000
-    - m_Data: 2147483647
+    - m_Data: 56050
+    - m_Data: 56052
+    - m_Data: 56054
+    - m_Data: 56056
+    - m_Data: 56058
+    - m_Data: 56060
+    - m_Data: 56062
+    - m_Data: 56064
+    - m_Data: 56066
+    - m_Data: 56068
+    - m_Data: 56070
+    - m_Data: 56072
+    - m_Data: 56074
+    - m_Data: 56076
+    - m_Data: 56078
+    - m_Data: 56080
+    - m_Data: 56082
+    - m_Data: 56084
+    - m_Data: 56086
+    - m_Data: 56088
+    - m_Data: 56090
+    - m_Data: 56092
+    - m_Data: 56094
+    - m_Data: 56096
+    - m_Data: 56098
+    - m_Data: 56100
+    - m_Data: 56102
+    - m_Data: 56104
+    - m_Data: 56106
+    - m_Data: 56108
+    - m_Data: 56110
+    - m_Data: 56112
+    - m_Data: 56114
+    - m_Data: 56116
+    - m_Data: 56118
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1566,41 +1562,41 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 55414
-    - m_Data: 55416
-    - m_Data: 55418
-    - m_Data: 55420
-    - m_Data: 55422
-    - m_Data: 55424
-    - m_Data: 55426
-    - m_Data: 55428
-    - m_Data: 55430
-    - m_Data: 55432
-    - m_Data: 55434
-    - m_Data: 55436
-    - m_Data: 55438
-    - m_Data: 55440
-    - m_Data: 55442
-    - m_Data: 55444
-    - m_Data: 55446
-    - m_Data: 55448
-    - m_Data: 55450
-    - m_Data: 55452
-    - m_Data: 55454
-    - m_Data: 55456
-    - m_Data: 55458
-    - m_Data: 55460
-    - m_Data: 55462
-    - m_Data: 55464
-    - m_Data: 55466
-    - m_Data: 55468
-    - m_Data: 55470
-    - m_Data: 55472
-    - m_Data: 55474
-    - m_Data: 55476
-    - m_Data: 55478
-    - m_Data: 55480
-    - m_Data: 55482
+    - m_Data: 56050
+    - m_Data: 56052
+    - m_Data: 56054
+    - m_Data: 56056
+    - m_Data: 56058
+    - m_Data: 56060
+    - m_Data: 56062
+    - m_Data: 56064
+    - m_Data: 56066
+    - m_Data: 56068
+    - m_Data: 56070
+    - m_Data: 56072
+    - m_Data: 56074
+    - m_Data: 56076
+    - m_Data: 56078
+    - m_Data: 56080
+    - m_Data: 56082
+    - m_Data: 56084
+    - m_Data: 56086
+    - m_Data: 56088
+    - m_Data: 56090
+    - m_Data: 56092
+    - m_Data: 56094
+    - m_Data: 56096
+    - m_Data: 56098
+    - m_Data: 56100
+    - m_Data: 56102
+    - m_Data: 56104
+    - m_Data: 56106
+    - m_Data: 56108
+    - m_Data: 56110
+    - m_Data: 56112
+    - m_Data: 56114
+    - m_Data: 56116
+    - m_Data: 56118
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1743,7 +1739,7 @@ MonoBehaviour:
     m_DynamicPanelBehavior: 0
   m_LockTracker:
     m_IsLocked: 0
-  m_LastSelectedObjectID: -66672
+  m_LastSelectedObjectID: 0
 --- !u!114 &21
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1765,8 +1761,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Inspector\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1115.2001
-    y: 79.200005
+    x: 1116.2
+    y: 24
     width: 419.80005
     height: 690.8
   m_SerializedDataModeController:

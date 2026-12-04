@@ -5,9 +5,11 @@ using UnityEngine;
 public class RooftopEnemyAI : MonoBehaviour
 {
     public Transform player;
+
     public float chaseSpeed = 5f;
     public float rotationSpeed = 360f;
     public float gravity = -20f;
+    public float stopDistance = 1.5f;
 
     private CharacterController controller;
     private float verticalVelocity;
@@ -22,21 +24,19 @@ public class RooftopEnemyAI : MonoBehaviour
         if (player == null)
             return;
 
+        // Find direction towards player
         Vector3 direction = player.position - transform.position;
+
+        // Ignore height difference
         direction.y = 0f;
 
-        Debug.DrawLine(
-            transform.position,
-            player.position,
-            Color.red
-        );
+        float distance = direction.magnitude;
 
-        if (direction.sqrMagnitude > 0.01f)
+        // Rotate towards player
+        if (distance > 0.01f)
         {
-            direction.Normalize();
-
             Quaternion targetRotation =
-                Quaternion.LookRotation(direction);
+                Quaternion.LookRotation(direction.normalized);
 
             transform.rotation = Quaternion.RotateTowards(
                 transform.rotation,
@@ -45,12 +45,24 @@ public class RooftopEnemyAI : MonoBehaviour
             );
         }
 
-        if (controller.isGrounded && verticalVelocity < 0)
+        // Gravity
+        if (controller.isGrounded && verticalVelocity < 0f)
+        {
             verticalVelocity = -2f;
+        }
         else
+        {
             verticalVelocity += gravity * Time.deltaTime;
+        }
 
-        Vector3 movement = direction * chaseSpeed;
+        // Chase player
+        Vector3 movement = Vector3.zero;
+
+        if (distance > stopDistance)
+        {
+            movement = direction.normalized * chaseSpeed;
+        }
+
         movement.y = verticalVelocity;
 
         controller.Move(movement * Time.deltaTime);

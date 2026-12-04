@@ -4,68 +4,63 @@ using UnityEngine;
 public class RobotPartsController : MonoBehaviour
 {
     [Header("Robot Parts")]
-    public Transform legsPart;
+    public Transform body;
     public Transform robotHead;
 
-    [Header("Player")]
-    public Transform player;
+    [Header("Body Animation")]
+    public float bobSpeed = 2f;
+    public float bobAmount = 0.06f;
+    public float tiltAmount = 4f;
 
-    [Header("Settings")]
-    public float rotationSpeed = 8f;
-    public float headTurnSpeed = 5f;
+    [Header("Head Animation")]
+    public float headTurnSpeed = 2f;
+    public float headTurnAmount = 30f;
 
-    private CharacterController controller;
-    private Quaternion originalLegRotation;
+    private Vector3 bodyStartPosition;
+    private Quaternion bodyStartRotation;
+    private Quaternion headStartRotation;
 
     void Start()
     {
-        controller = GetComponent<CharacterController>();
+        if (body != null)
+        {
+            bodyStartPosition = body.localPosition;
+            bodyStartRotation = body.localRotation;
+        }
 
-        if (legsPart != null)
-            originalLegRotation = legsPart.localRotation;
+        if (robotHead != null)
+            headStartRotation = robotHead.localRotation;
     }
 
     void Update()
     {
-        RotateLegs();
-        LookAtPlayer();
+        AnimateBody();
+        AnimateHead();
     }
 
-    void RotateLegs()
+    void AnimateBody()
     {
-        if (legsPart == null || controller == null)
-            return;
+        if (body == null) return;
 
-        bool moving = controller.velocity.magnitude > 0.1f;
+        float movement = Mathf.Sin(Time.time * bobSpeed);
 
-        Quaternion targetRotation = moving
-            ? originalLegRotation * Quaternion.Euler(0, 180, 0)
-            : originalLegRotation;
+        // Gentle floating movement
+        body.localPosition = bodyStartPosition +
+            Vector3.up * movement * bobAmount;
 
-        legsPart.localRotation = Quaternion.Slerp(
-            legsPart.localRotation,
-            targetRotation,
-            rotationSpeed * Time.deltaTime
-        );
+        // Gentle mechanical rocking
+        body.localRotation = bodyStartRotation *
+            Quaternion.Euler(0, 0, movement * tiltAmount);
     }
 
-    void LookAtPlayer()
+    void AnimateHead()
     {
-        if (robotHead == null || player == null)
-            return;
+        if (robotHead == null) return;
 
-        Vector3 direction =
-            player.position - robotHead.position;
+        float turn = Mathf.Sin(Time.time * headTurnSpeed)
+                     * headTurnAmount;
 
-        if (direction.sqrMagnitude < 0.001f)
-            return;
-
-        Quaternion target = Quaternion.LookRotation(direction);
-
-        robotHead.rotation = Quaternion.Slerp(
-            robotHead.rotation,
-            target,
-            headTurnSpeed * Time.deltaTime
-        );
+        robotHead.localRotation = headStartRotation *
+            Quaternion.Euler(0, turn, 0);
     }
 }
