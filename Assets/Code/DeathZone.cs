@@ -5,6 +5,7 @@ public class DeathZone : MonoBehaviour
 {
     public GameObject gameHUD;
     public GameObject deathHUD;
+    public AudioSource backgroundMusic;
 
     private bool hasTriggered = false;
 
@@ -37,6 +38,12 @@ public class DeathZone : MonoBehaviour
             {
                 script.enabled = false;
             }
+        }
+
+        // Stop background music
+        if (backgroundMusic != null)
+        {
+            backgroundMusic.Stop();
         }
 
         // Hide gameplay Canvas
