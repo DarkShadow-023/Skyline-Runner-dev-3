@@ -1,0 +1,2136 @@
+{
+  "schema_version": "2.5",
+  "kind": "kit",
+  "asset_id": "shibuya-commercial-facade-kit",
+  "version": "v001",
+  "units": "meters",
+  "axis_forward": "-Z",
+  "axis_up": "Y",
+  "axis_conversion": "baked",
+  "coordinates": "blender_world_z_up",
+  "normal_map": "OpenGL (+Y)",
+  "orm_layout": "R=AO, G=Roughness, B=Metallic",
+  "texture_naming": "Textures/T_<model | library material>[-<set>]_<type>; <type> is the last _ token",
+  "textures": [
+    {
+      "file": "Textures/T_building-fiber-cement_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_building-fiber-cement_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_concrete-cast-pale_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_concrete-cast-pale_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_concrete-cast-pale_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor-Artwork-ground-floor-DisplaySet_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor-Lamps-GF_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor-Lamps-GF_Emission.png",
+      "type": "Emission",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_roof_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_roof_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_rooftop-billboard-Artwork-RB-Billboard_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_rooftop-billboard_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_rooftop-billboard_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_upper-curtain-wall_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_upper-curtain-wall_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_upper-sign-bay-Artwork-US-Billboard_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_upper-sign-bay_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_upper-sign-bay_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_vertical-sign-cap_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_vertical-sign-cap_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_vertical-sign-segment-Artwork-VS-Sign_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_vertical-sign-segment_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_shibuya-commercial-facade-kit_vertical-sign-segment_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_shopfront-aluminum_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_shopfront-aluminum_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_stone-granite-flamed-slab_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_stone-granite-flamed-slab_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_stone-granite-flamed-slab_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_vending-black-plastic_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_vending-black-plastic_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_vending-painted-metal_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_vending-painted-metal_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    }
+  ],
+  "preview": "Previews/shibuya-commercial-facade-kit.png",
+  "pieces": [
+    {
+      "id": "ground-floor",
+      "file": "shibuya-commercial-facade-kit_ground-floor.fbx",
+      "triangles": 588,
+      "children": [
+        {
+          "name": "GF_ShopCeilingLights",
+          "render_class": "emissive"
+        },
+        {
+          "name": "GF_FasciaFace",
+          "render_class": "emissive"
+        },
+        {
+          "name": "GF_FasciaLedStrip",
+          "render_class": "emissive"
+        },
+        {
+          "name": "GF_LobbyDoorGlass",
+          "render_class": "transparent"
+        },
+        {
+          "name": "GF_DirectoryFace",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_shibuya-commercial-facade-kit_ground-floor-concrete",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_ground-floor-granite",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_stone-granite-flamed-slab_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_stone-granite-flamed-slab_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_stone-granite-flamed-slab_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.673,
+            0.694,
+            0.713
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_ground-floor-void",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-black-plastic_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-black-plastic_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_ground-floor-Lamps-GF",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor-Lamps-GF_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor-Lamps-GF_Emission.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.3,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 5.0
+          }
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_ground-floor-aluminium",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_ground-floor-dark-paint",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.347,
+            0.357,
+            0.382
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_ground-floor-Artwork-ground-floor-DisplaySet",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor-Artwork-ground-floor-DisplaySet_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_ground-floor-Artwork-ground-floor-DisplaySet_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.35,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 2.0
+          }
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_ground-floor-WindowGlass",
+          "route": "custom",
+          "render_class": "transparent",
+          "alpha_mode": "BLEND",
+          "double_sided": true,
+          "textures": [],
+          "factors": {
+            "base_color": [
+              0.55,
+              0.65,
+              0.7,
+              1.0
+            ],
+            "roughness": 0.05,
+            "metallic": 0.0,
+            "alpha": 0.3,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        }
+      ],
+      "preview": "Previews/shibuya-commercial-facade-kit_ground-floor.png"
+    },
+    {
+      "id": "upper-sign-bay",
+      "file": "shibuya-commercial-facade-kit_upper-sign-bay.fbx",
+      "triangles": 372,
+      "children": [
+        {
+          "name": "US_WindowGlass",
+          "render_class": "transparent"
+        },
+        {
+          "name": "US_BBFace",
+          "render_class": "emissive"
+        },
+        {
+          "name": "US_BBLedStrip",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_shibuya-commercial-facade-kit_upper-sign-bay-concrete",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-sign-bay_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-sign-bay_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_upper-sign-bay-granite",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_stone-granite-flamed-slab_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-sign-bay_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_stone-granite-flamed-slab_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_stone-granite-flamed-slab_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-sign-bay_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.673,
+            0.694,
+            0.713
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_upper-sign-bay-aluminium",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-sign-bay_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-sign-bay_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_upper-sign-bay-cladding",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_building-fiber-cement_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-sign-bay_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_building-fiber-cement_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-sign-bay_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_upper-sign-bay-WindowGlass",
+          "route": "custom",
+          "render_class": "transparent",
+          "alpha_mode": "BLEND",
+          "double_sided": true,
+          "textures": [],
+          "factors": {
+            "base_color": [
+              0.55,
+              0.65,
+              0.7,
+              1.0
+            ],
+            "roughness": 0.05,
+            "metallic": 0.0,
+            "alpha": 0.3,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_upper-sign-bay-void",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-black-plastic_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-sign-bay_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-black-plastic_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-sign-bay_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_upper-sign-bay-dark-paint",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-sign-bay_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-sign-bay_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.347,
+            0.357,
+            0.382
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_upper-sign-bay-Artwork-US-Billboard",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-sign-bay-Artwork-US-Billboard_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-sign-bay-Artwork-US-Billboard_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.35,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 2.0
+          }
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_upper-sign-bay-Emit-USBillboardLED",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [],
+          "factors": {
+            "base_color": [
+              0.9,
+              0.95,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.3,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_color": [
+              0.86,
+              0.93,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 5.0
+          }
+        }
+      ],
+      "preview": "Previews/shibuya-commercial-facade-kit_upper-sign-bay.png"
+    },
+    {
+      "id": "upper-curtain-wall",
+      "file": "shibuya-commercial-facade-kit_upper-curtain-wall.fbx",
+      "triangles": 660,
+      "children": [
+        {
+          "name": "UC_VisionGlass",
+          "render_class": "transparent"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_shibuya-commercial-facade-kit_upper-curtain-wall-concrete",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-curtain-wall_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-curtain-wall_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_upper-curtain-wall-granite",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_stone-granite-flamed-slab_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-curtain-wall_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_stone-granite-flamed-slab_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_stone-granite-flamed-slab_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-curtain-wall_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.673,
+            0.694,
+            0.713
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_upper-curtain-wall-aluminium",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-curtain-wall_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-curtain-wall_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_upper-curtain-wall-dark-paint",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-curtain-wall_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-curtain-wall_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.347,
+            0.357,
+            0.382
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_upper-curtain-wall-CurtainWallGlass",
+          "route": "custom",
+          "render_class": "transparent",
+          "alpha_mode": "BLEND",
+          "double_sided": true,
+          "textures": [],
+          "factors": {
+            "base_color": [
+              0.45,
+              0.58,
+              0.66,
+              1.0
+            ],
+            "roughness": 0.05,
+            "metallic": 0.0,
+            "alpha": 0.35,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_upper-curtain-wall-void",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-black-plastic_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-curtain-wall_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-black-plastic_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_upper-curtain-wall_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "preview": "Previews/shibuya-commercial-facade-kit_upper-curtain-wall.png"
+    },
+    {
+      "id": "vertical-sign-segment",
+      "file": "shibuya-commercial-facade-kit_vertical-sign-segment.fbx",
+      "triangles": 288,
+      "children": [
+        {
+          "name": "VS_FaceW",
+          "render_class": "emissive"
+        },
+        {
+          "name": "VS_LedStripW",
+          "render_class": "emissive"
+        },
+        {
+          "name": "VS_FaceE",
+          "render_class": "emissive"
+        },
+        {
+          "name": "VS_LedStripE",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_shibuya-commercial-facade-kit_vertical-sign-segment-dark-paint",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_vertical-sign-segment_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_vertical-sign-segment_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.347,
+            0.357,
+            0.382
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_vertical-sign-segment-Artwork-VS-Sign",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_vertical-sign-segment-Artwork-VS-Sign_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_vertical-sign-segment-Artwork-VS-Sign_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.35,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 2.0
+          }
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_vertical-sign-segment-aluminium",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_vertical-sign-segment_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_vertical-sign-segment_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_vertical-sign-segment-Lamps-VS",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [],
+          "factors": {
+            "base_color": [
+              0.9,
+              0.95,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.3,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_color": [
+              0.86,
+              0.93,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 5.0
+          }
+        }
+      ],
+      "preview": "Previews/shibuya-commercial-facade-kit_vertical-sign-segment.png"
+    },
+    {
+      "id": "vertical-sign-cap",
+      "file": "shibuya-commercial-facade-kit_vertical-sign-cap.fbx",
+      "triangles": 36,
+      "children": [],
+      "materials": [
+        {
+          "name": "M_shibuya-commercial-facade-kit_vertical-sign-cap-dark-paint",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_vertical-sign-cap_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_vertical-sign-cap_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.347,
+            0.357,
+            0.382
+          ]
+        }
+      ],
+      "preview": "Previews/shibuya-commercial-facade-kit_vertical-sign-cap.png"
+    },
+    {
+      "id": "roof",
+      "file": "shibuya-commercial-facade-kit_roof.fbx",
+      "triangles": 120,
+      "children": [],
+      "materials": [
+        {
+          "name": "M_shibuya-commercial-facade-kit_roof-cladding",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_building-fiber-cement_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_roof_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_building-fiber-cement_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_roof_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_roof-concrete",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_roof_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_roof_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_roof-aluminium",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_roof_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_roof_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "preview": "Previews/shibuya-commercial-facade-kit_roof.png"
+    },
+    {
+      "id": "rooftop-billboard",
+      "file": "shibuya-commercial-facade-kit_rooftop-billboard.fbx",
+      "triangles": 396,
+      "children": [
+        {
+          "name": "RB_Face",
+          "render_class": "emissive"
+        },
+        {
+          "name": "RB_LedStrip",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_shibuya-commercial-facade-kit_rooftop-billboard-concrete",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_rooftop-billboard_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_rooftop-billboard_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_rooftop-billboard-dark-paint",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_rooftop-billboard_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_rooftop-billboard_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.347,
+            0.357,
+            0.382
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_rooftop-billboard-Artwork-RB-Billboard",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_rooftop-billboard-Artwork-RB-Billboard_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_rooftop-billboard-Artwork-RB-Billboard_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.35,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 2.0
+          }
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_rooftop-billboard-aluminium",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_shibuya-commercial-facade-kit_rooftop-billboard_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_shibuya-commercial-facade-kit_rooftop-billboard_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_shibuya-commercial-facade-kit_rooftop-billboard-Emit-RBBillboardLED",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [],
+          "factors": {
+            "base_color": [
+              0.9,
+              0.95,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.3,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_color": [
+              0.86,
+              0.93,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 5.0
+          }
+        }
+      ],
+      "preview": "Previews/shibuya-commercial-facade-kit_rooftop-billboard.png"
+    }
+  ],
+  "assemblies": [
+    {
+      "id": "shibuya-6f",
+      "name": "Review building: 6 storeys (ground-floor shopfront, sign bays and curtain-wall storeys alternating, roof), full-height vertical sign on the right pier and rooftop billboard, 9.00 m wide",
+      "coordinates": "fbx",
+      "triangles": 5016,
+      "instances": [
+        {
+          "piece": "ground-floor",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "upper-sign-bay",
+          "position": [
+            0.0,
+            4.2,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "vertical-sign-segment",
+          "position": [
+            8.7,
+            4.198,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "upper-curtain-wall",
+          "position": [
+            0.0,
+            7.8,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "vertical-sign-segment",
+          "position": [
+            8.7,
+            7.798,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "upper-sign-bay",
+          "position": [
+            0.0,
+            11.4,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "vertical-sign-segment",
+          "position": [
+            8.7,
+            11.398,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "upper-curtain-wall",
+          "position": [
+            0.0,
+            15.0,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "vertical-sign-segment",
+          "position": [
+            8.7,
+            14.998,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "upper-sign-bay",
+          "position": [
+            0.0,
+            18.6,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "vertical-sign-segment",
+          "position": [
+            8.7,
+            18.598,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "roof",
+          "position": [
+            0.0,
+            22.2,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "vertical-sign-cap",
+          "position": [
+            8.7,
+            22.2,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "rooftop-billboard",
+          "position": [
+            0.0,
+            22.25,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        }
+      ],
+      "preview": "Previews/Assemblies/shibuya-commercial-facade-kit_shibuya-6f.png"
+    }
+  ]
+}

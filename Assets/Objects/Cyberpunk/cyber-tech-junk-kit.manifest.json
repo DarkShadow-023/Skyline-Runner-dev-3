@@ -1,0 +1,695 @@
+{
+  "schema_version": "2.5",
+  "kind": "kit",
+  "asset_id": "cyber-tech-junk-kit",
+  "version": "v001",
+  "units": "meters",
+  "axis_forward": "-Z",
+  "axis_up": "Y",
+  "axis_conversion": "baked",
+  "coordinates": "blender_world_z_up",
+  "normal_map": "OpenGL (+Y)",
+  "orm_layout": "R=AO, G=Roughness, B=Metallic",
+  "texture_naming": "Textures/T_<model | library material>[-<set>]_<type>; <type> is the last _ token",
+  "textures": [
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_charger-stack_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_charger-stack_Emission.png",
+      "type": "Emission",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_charger-stack_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_closed-rack-RC-Status_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_closed-rack_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_closed-rack_Emission.png",
+      "type": "Emission",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_closed-rack_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_monitor-stack-MON-Screen0_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_monitor-stack-MON-Screen1_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_monitor-stack-MON-Screen2_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_monitor-stack_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_monitor-stack_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_monitor-stack_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_open-rack-RO-Status_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_open-rack_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_open-rack_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_parts-shelf_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_parts-shelf_Emission.png",
+      "type": "Emission",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-tech-junk-kit_parts-shelf_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    }
+  ],
+  "preview": "Previews/cyber-tech-junk-kit.png",
+  "pieces": [
+    {
+      "id": "closed-rack",
+      "file": "cyber-tech-junk-kit_closed-rack.fbx",
+      "triangles": 476,
+      "children": [
+        {
+          "name": "RC_DoorInset",
+          "render_class": "emissive"
+        },
+        {
+          "name": "RC_Status",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_cyber-tech-junk-kit_closed-rack",
+          "route": "prop",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_closed-rack_BaseColor.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_closed-rack_ORM.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_cyber-tech-junk-kit_closed-rack-emissive",
+          "route": "prop",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_closed-rack_BaseColor.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_closed-rack_ORM.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_closed-rack_Emission.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_strength": 3.0
+          }
+        },
+        {
+          "name": "M_cyber-tech-junk-kit_closed-rack-RC-Status",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_closed-rack-RC-Status_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_closed-rack-RC-Status_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.38,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 1.4
+          }
+        }
+      ],
+      "preview": "Previews/cyber-tech-junk-kit_closed-rack.png"
+    },
+    {
+      "id": "open-rack",
+      "file": "cyber-tech-junk-kit_open-rack.fbx",
+      "triangles": 1196,
+      "children": [
+        {
+          "name": "RO_Status0",
+          "render_class": "emissive"
+        },
+        {
+          "name": "RO_Status1",
+          "render_class": "emissive"
+        },
+        {
+          "name": "RO_Status2",
+          "render_class": "emissive"
+        },
+        {
+          "name": "RO_Status3",
+          "render_class": "emissive"
+        },
+        {
+          "name": "RO_Status4",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_cyber-tech-junk-kit_open-rack",
+          "route": "prop",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_open-rack_BaseColor.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_open-rack_ORM.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_cyber-tech-junk-kit_open-rack-RO-Status",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_open-rack-RO-Status_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_open-rack-RO-Status_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.5,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 1.4
+          }
+        }
+      ],
+      "preview": "Previews/cyber-tech-junk-kit_open-rack.png"
+    },
+    {
+      "id": "parts-shelf",
+      "file": "cyber-tech-junk-kit_parts-shelf.fbx",
+      "triangles": 1192,
+      "children": [
+        {
+          "name": "SH_Bin0_0Module",
+          "render_class": "emissive"
+        },
+        {
+          "name": "SH_Bin0_1Module",
+          "render_class": "emissive"
+        },
+        {
+          "name": "SH_Bin1_0Module",
+          "render_class": "emissive"
+        },
+        {
+          "name": "SH_Bin1_1Module",
+          "render_class": "emissive"
+        },
+        {
+          "name": "SH_Bin2_0Module",
+          "render_class": "emissive"
+        },
+        {
+          "name": "SH_Bin2_1Module",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_cyber-tech-junk-kit_parts-shelf",
+          "route": "prop",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_parts-shelf_BaseColor.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_parts-shelf_ORM.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_cyber-tech-junk-kit_parts-shelf-emissive",
+          "route": "prop",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_parts-shelf_BaseColor.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_parts-shelf_ORM.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_parts-shelf_Emission.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_strength": 3.0
+          }
+        }
+      ],
+      "preview": "Previews/cyber-tech-junk-kit_parts-shelf.png"
+    },
+    {
+      "id": "monitor-stack",
+      "file": "cyber-tech-junk-kit_monitor-stack.fbx",
+      "triangles": 616,
+      "children": [
+        {
+          "name": "MON_Screen0",
+          "render_class": "emissive"
+        },
+        {
+          "name": "MON_Screen1",
+          "render_class": "emissive"
+        },
+        {
+          "name": "MON_Screen2",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_cyber-tech-junk-kit_monitor-stack",
+          "route": "prop",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_monitor-stack_BaseColor.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_monitor-stack_Normal.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_monitor-stack_ORM.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_cyber-tech-junk-kit_monitor-stack-MON-Screen0",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_monitor-stack-MON-Screen0_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_monitor-stack-MON-Screen0_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.38,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 1.4
+          }
+        },
+        {
+          "name": "M_cyber-tech-junk-kit_monitor-stack-MON-Screen1",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_monitor-stack-MON-Screen1_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_monitor-stack-MON-Screen1_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.38,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 1.4
+          }
+        },
+        {
+          "name": "M_cyber-tech-junk-kit_monitor-stack-MON-Screen2",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_monitor-stack-MON-Screen2_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_monitor-stack-MON-Screen2_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.38,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 1.4
+          }
+        }
+      ],
+      "preview": "Previews/cyber-tech-junk-kit_monitor-stack.png"
+    },
+    {
+      "id": "charger-stack",
+      "file": "cyber-tech-junk-kit_charger-stack.fbx",
+      "triangles": 884,
+      "children": [
+        {
+          "name": "CH_Brick0",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CH_Status0",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CH_Brick1",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CH_Status1",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CH_Brick2",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CH_Status2",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CH_Brick3",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CH_Status3",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CH_Brick4",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CH_Status4",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CH_Brick5",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CH_Status5",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_cyber-tech-junk-kit_charger-stack",
+          "route": "prop",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_charger-stack_BaseColor.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_charger-stack_ORM.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_cyber-tech-junk-kit_charger-stack-emissive",
+          "route": "prop",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_charger-stack_BaseColor.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_charger-stack_ORM.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-tech-junk-kit_charger-stack_Emission.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_strength": 3.0
+          }
+        }
+      ],
+      "preview": "Previews/cyber-tech-junk-kit_charger-stack.png"
+    }
+  ]
+}

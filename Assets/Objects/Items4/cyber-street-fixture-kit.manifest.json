@@ -1,0 +1,676 @@
+{
+  "schema_version": "2.5",
+  "kind": "kit",
+  "asset_id": "cyber-street-fixture-kit",
+  "version": "v001",
+  "units": "meters",
+  "axis_forward": "-Z",
+  "axis_up": "Y",
+  "axis_conversion": "baked",
+  "coordinates": "blender_world_z_up",
+  "normal_map": "OpenGL (+Y)",
+  "orm_layout": "R=AO, G=Roughness, B=Metallic",
+  "texture_naming": "Textures/T_<model | library material>[-<set>]_<type>; <type> is the last _ token",
+  "textures": [
+    {
+      "file": "Textures/T_cyber-street-fixture-kit_double-arm_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-street-fixture-kit_double-arm_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_cyber-street-fixture-kit_lamp-arm-dome-Emission-lamp-arm-dome_Emission.png",
+      "type": "Emission",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-street-fixture-kit_lamp-arm-dome_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-street-fixture-kit_lamp-arm-dome_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_cyber-street-fixture-kit_led-column_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-street-fixture-kit_led-column_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_cyber-street-fixture-kit_lit-bollard_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-street-fixture-kit_lit-bollard_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_cyber-street-fixture-kit_pole-dome_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-street-fixture-kit_pole-dome_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_cyber-street-fixture-kit_road-sign-Sign_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-street-fixture-kit_road-sign_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-street-fixture-kit_road-sign_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_cyber-street-fixture-kit_single-arm_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-street-fixture-kit_single-arm_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    }
+  ],
+  "preview": "Previews/cyber-street-fixture-kit.png",
+  "pieces": [
+    {
+      "id": "single-arm",
+      "file": "cyber-street-fixture-kit_single-arm.fbx",
+      "triangles": 588,
+      "children": [
+        {
+          "name": "SA_HeadR_Diffuser",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_cyber-street-fixture-kit_single-arm",
+          "route": "prop",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_single-arm_BaseColor.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_single-arm_ORM.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_cyber-street-fixture-kit_single-arm-Emission-single-arm",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_single-arm_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_single-arm_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.35,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 2.0
+          }
+        }
+      ],
+      "preview": "Previews/cyber-street-fixture-kit_single-arm.png"
+    },
+    {
+      "id": "double-arm",
+      "file": "cyber-street-fixture-kit_double-arm.fbx",
+      "triangles": 780,
+      "children": [
+        {
+          "name": "DA_HeadL_Diffuser",
+          "render_class": "emissive"
+        },
+        {
+          "name": "DA_HeadR_Diffuser",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_cyber-street-fixture-kit_double-arm",
+          "route": "prop",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_double-arm_BaseColor.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_double-arm_ORM.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_cyber-street-fixture-kit_double-arm-Emission-double-arm",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_double-arm_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_double-arm_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.35,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 2.0
+          }
+        }
+      ],
+      "preview": "Previews/cyber-street-fixture-kit_double-arm.png"
+    },
+    {
+      "id": "led-column",
+      "file": "cyber-street-fixture-kit_led-column.fbx",
+      "triangles": 660,
+      "children": [
+        {
+          "name": "LC_Lantern",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_cyber-street-fixture-kit_led-column",
+          "route": "prop",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_led-column_BaseColor.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_led-column_ORM.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_cyber-street-fixture-kit_led-column-Emission-led-column",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_led-column_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_led-column_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.35,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 2.0
+          }
+        }
+      ],
+      "preview": "Previews/cyber-street-fixture-kit_led-column.png"
+    },
+    {
+      "id": "pole-dome",
+      "file": "cyber-street-fixture-kit_pole-dome.fbx",
+      "triangles": 724,
+      "children": [
+        {
+          "name": "CP_Indicator",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_cyber-street-fixture-kit_pole-dome",
+          "route": "prop",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_pole-dome_BaseColor.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_pole-dome_ORM.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_cyber-street-fixture-kit_pole-dome-Emission-pole-dome",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_pole-dome_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_pole-dome_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.35,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 3.0
+          }
+        }
+      ],
+      "preview": "Previews/cyber-street-fixture-kit_pole-dome.png"
+    },
+    {
+      "id": "lamp-arm-dome",
+      "file": "cyber-street-fixture-kit_lamp-arm-dome.fbx",
+      "triangles": 888,
+      "children": [
+        {
+          "name": "CA_HeadR_Diffuser",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CA_Indicator",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_cyber-street-fixture-kit_lamp-arm-dome",
+          "route": "prop",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_lamp-arm-dome_BaseColor.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_lamp-arm-dome_ORM.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_cyber-street-fixture-kit_lamp-arm-dome-Emission-lamp-arm-dome",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_lamp-arm-dome_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_lamp-arm-dome-Emission-lamp-arm-dome_Emission.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.35,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 3.0
+          }
+        }
+      ],
+      "preview": "Previews/cyber-street-fixture-kit_lamp-arm-dome.png"
+    },
+    {
+      "id": "lit-bollard",
+      "file": "cyber-street-fixture-kit_lit-bollard.fbx",
+      "triangles": 360,
+      "children": [
+        {
+          "name": "BO_Diffuser",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_cyber-street-fixture-kit_lit-bollard",
+          "route": "prop",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_lit-bollard_BaseColor.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_lit-bollard_ORM.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_cyber-street-fixture-kit_lit-bollard-Emission-lit-bollard",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_lit-bollard_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_lit-bollard_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.35,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 3.0
+          }
+        }
+      ],
+      "preview": "Previews/cyber-street-fixture-kit_lit-bollard.png"
+    },
+    {
+      "id": "road-sign",
+      "file": "cyber-street-fixture-kit_road-sign.fbx",
+      "triangles": 880,
+      "children": [
+        {
+          "name": "SG_EmitterSlit",
+          "render_class": "emissive"
+        },
+        {
+          "name": "SG_ReceiverSlit",
+          "render_class": "emissive"
+        },
+        {
+          "name": "SG_Hologram",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_cyber-street-fixture-kit_road-sign",
+          "route": "prop",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_road-sign_BaseColor.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_road-sign_ORM.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_cyber-street-fixture-kit_road-sign-Emission-road-sign",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_road-sign_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_road-sign_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.35,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 3.0
+          }
+        },
+        {
+          "name": "M_cyber-street-fixture-kit_road-sign-Sign",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "BLEND",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "uses_alpha": true,
+              "file": "Textures/T_cyber-street-fixture-kit_road-sign-Sign_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-street-fixture-kit_road-sign-Sign_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.2,
+            "metallic": 0.0,
+            "emission_strength": 1.4
+          }
+        }
+      ],
+      "preview": "Previews/cyber-street-fixture-kit_road-sign.png"
+    }
+  ]
+}

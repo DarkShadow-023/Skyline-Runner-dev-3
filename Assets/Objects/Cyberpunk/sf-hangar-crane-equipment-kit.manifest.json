@@ -1,0 +1,2336 @@
+{
+  "schema_version": "2.5",
+  "kind": "kit",
+  "asset_id": "sf-hangar-crane-equipment-kit",
+  "version": "v001",
+  "units": "meters",
+  "axis_forward": "-Z",
+  "axis_up": "Y",
+  "axis_conversion": "baked",
+  "coordinates": "blender_world_z_up",
+  "normal_map": "OpenGL (+Y)",
+  "orm_layout": "R=AO, G=Roughness, B=Metallic",
+  "texture_naming": "Textures/T_<model | library material>[-<set>]_<type>; <type> is the last _ token",
+  "textures": [
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-chain_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-chain_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-chain_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-deck_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-deck_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-deck_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-drum_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-drum_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-drum_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-estop_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-estop_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-estop_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-flange_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-flange_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-flange_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-frame_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-frame_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-frame_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-hazard_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-hazard_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-hazard_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-metal_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-metal_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-metal_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-pad_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-pad_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-pad_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-rope_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-rope_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-rope_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-shell_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-shell_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-shell_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-stripe_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-stripe_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit-stripe_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit_gantry_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit_gantry_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit_jib_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit_jib_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit_rail_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-hangar-crane-equipment-kit_rail_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    }
+  ],
+  "preview": "Previews/sf-hangar-crane-equipment-kit.png",
+  "pieces": [
+    {
+      "id": "gantry",
+      "file": "sf-hangar-crane-equipment-kit_gantry.fbx",
+      "triangles": 9224,
+      "children": [
+        {
+          "name": "GC_Lights",
+          "render_class": "emissive"
+        },
+        {
+          "name": "GC_LegLights",
+          "render_class": "emissive"
+        },
+        {
+          "name": "GC_Wheel_LFO",
+          "render_class": "separate",
+          "origin": [
+            -10.0,
+            -3.85,
+            0.463
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {}
+        },
+        {
+          "name": "GC_Wheel_LFI",
+          "render_class": "separate",
+          "origin": [
+            -10.0,
+            -3.05,
+            0.463
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {}
+        },
+        {
+          "name": "GC_Wheel_LBI",
+          "render_class": "separate",
+          "origin": [
+            -10.0,
+            3.05,
+            0.463
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {}
+        },
+        {
+          "name": "GC_Wheel_LBO",
+          "render_class": "separate",
+          "origin": [
+            -10.0,
+            3.85,
+            0.463
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {}
+        },
+        {
+          "name": "GC_Wheel_RFO",
+          "render_class": "separate",
+          "origin": [
+            10.0,
+            -3.85,
+            0.463
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {}
+        },
+        {
+          "name": "GC_Wheel_RFI",
+          "render_class": "separate",
+          "origin": [
+            10.0,
+            -3.05,
+            0.463
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {}
+        },
+        {
+          "name": "GC_Wheel_RBI",
+          "render_class": "separate",
+          "origin": [
+            10.0,
+            3.05,
+            0.463
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {}
+        },
+        {
+          "name": "GC_Wheel_RBO",
+          "render_class": "separate",
+          "origin": [
+            10.0,
+            3.85,
+            0.463
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {}
+        },
+        {
+          "name": "GC_Trolley",
+          "render_class": "separate",
+          "origin": [
+            2.0,
+            0.0,
+            13.88
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local X",
+            "slide_open_m": -10.0,
+            "slide_note": "Rest pose at X+2.0 m. Travels along the girder rails between the end stops (about -8.4..+8.4 m world X); the ropes and hook block are children and move with it."
+          }
+        },
+        {
+          "name": "GC_TrolleyDrum",
+          "render_class": "separate",
+          "origin": [
+            2.0,
+            0.0,
+            13.88
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "GC_Trolley"
+          },
+          "parent": "GC_Trolley"
+        },
+        {
+          "name": "GC_TrolleyWheels",
+          "render_class": "separate",
+          "origin": [
+            2.0,
+            0.0,
+            13.88
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "GC_Trolley"
+          },
+          "parent": "GC_Trolley"
+        },
+        {
+          "name": "GC_TrolleyCovers",
+          "render_class": "separate",
+          "origin": [
+            2.0,
+            0.0,
+            13.88
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "GC_Trolley"
+          },
+          "parent": "GC_Trolley"
+        },
+        {
+          "name": "GC_TrolleyEndBlocks",
+          "render_class": "separate",
+          "origin": [
+            2.0,
+            0.0,
+            13.88
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "GC_Trolley"
+          },
+          "parent": "GC_Trolley"
+        },
+        {
+          "name": "GC_TrolleyMotor",
+          "render_class": "separate",
+          "origin": [
+            2.0,
+            0.0,
+            13.88
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "GC_Trolley"
+          },
+          "parent": "GC_Trolley"
+        },
+        {
+          "name": "GC_TrolleyMotorFeet",
+          "render_class": "separate",
+          "origin": [
+            2.0,
+            0.0,
+            13.88
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "GC_Trolley"
+          },
+          "parent": "GC_Trolley"
+        },
+        {
+          "name": "GC_TrolleyBumpers",
+          "render_class": "separate",
+          "origin": [
+            2.0,
+            0.0,
+            13.88
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "GC_Trolley"
+          },
+          "parent": "GC_Trolley"
+        },
+        {
+          "name": "GC_TrolleyLight",
+          "render_class": "emissive",
+          "origin": [
+            2.0,
+            0.0,
+            13.88
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "GC_Trolley"
+          },
+          "parent": "GC_Trolley"
+        },
+        {
+          "name": "GC_TrolleyBeacon",
+          "render_class": "emissive",
+          "origin": [
+            2.0,
+            0.0,
+            13.88
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "GC_Trolley"
+          },
+          "parent": "GC_Trolley"
+        },
+        {
+          "name": "GC_HoistRopes",
+          "render_class": "separate",
+          "origin": [
+            1.8,
+            0.0,
+            14.7
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "GC_Trolley"
+          },
+          "parent": "GC_Trolley"
+        },
+        {
+          "name": "GC_HookBlock",
+          "render_class": "separate",
+          "origin": [
+            1.8,
+            0.0,
+            8.4
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local Z",
+            "slide_hoist_m": -6.4,
+            "slide_note": "Rest pose raised (sheave tops 8.4 m). Hoist travel, not an open motion: lowers along local Z by up to 6.4 m until the hook is about 0.7 m above the floor, while GC_HoistRopes scales with it; child of GC_Trolley, so it also travels with the trolley.",
+            "slide_parent_object": "GC_Trolley"
+          },
+          "parent": "GC_Trolley"
+        },
+        {
+          "name": "GC_HookBlockSheaves",
+          "render_class": "separate",
+          "origin": [
+            1.8,
+            0.0,
+            8.4
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "GC_HookBlock"
+          },
+          "parent": "GC_HookBlock"
+        },
+        {
+          "name": "GC_HookBlockSwivel",
+          "render_class": "separate",
+          "origin": [
+            1.8,
+            0.0,
+            8.4
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "GC_HookBlock"
+          },
+          "parent": "GC_HookBlock"
+        },
+        {
+          "name": "GC_HookBlockHook",
+          "render_class": "separate",
+          "origin": [
+            1.8,
+            0.0,
+            8.4
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "GC_HookBlock"
+          },
+          "parent": "GC_HookBlock"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_gantry-frame",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-frame_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_gantry_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-frame_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-frame_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_gantry_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_gantry-stripe",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-stripe_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_gantry_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-stripe_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-stripe_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_gantry_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_gantry-shell",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-shell_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_gantry_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-shell_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-shell_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_gantry_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_gantry-metal",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-metal_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_gantry_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-metal_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-metal_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_gantry_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_gantry-hazard",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-hazard_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_gantry_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-hazard_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-hazard_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_gantry_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_gantry-deck",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-deck_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_gantry_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-deck_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-deck_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_gantry_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_gantry-light",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [],
+          "factors": {
+            "base_color": [
+              0.6724,
+              0.9131,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.42,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_color": [
+              0.6724,
+              0.9131,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 2.0
+          }
+        },
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_gantry-drum",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-drum_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_gantry_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-drum_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-drum_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_gantry_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_gantry-beacon",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [],
+          "factors": {
+            "base_color": [
+              1.0,
+              0.4342,
+              0.013,
+              1.0
+            ],
+            "roughness": 0.42,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              0.4342,
+              0.013,
+              1.0
+            ],
+            "emission_strength": 3.0
+          }
+        },
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_gantry-rope",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-rope_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_gantry_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-rope_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-rope_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_gantry_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "preview": "Previews/sf-hangar-crane-equipment-kit_gantry.png"
+    },
+    {
+      "id": "rail",
+      "file": "sf-hangar-crane-equipment-kit_rail.fbx",
+      "triangles": 280,
+      "children": [],
+      "materials": [
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_rail-frame",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-frame_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_rail_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-frame_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-frame_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_rail_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_rail-metal",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-metal_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_rail_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-metal_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-metal_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_rail_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "preview": "Previews/sf-hangar-crane-equipment-kit_rail.png"
+    },
+    {
+      "id": "jib",
+      "file": "sf-hangar-crane-equipment-kit_jib.fbx",
+      "triangles": 3124,
+      "children": [
+        {
+          "name": "JB_FootLight",
+          "render_class": "emissive"
+        },
+        {
+          "name": "JB_Arm",
+          "render_class": "separate",
+          "origin": [
+            0.0,
+            0.0,
+            4.2
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "flap_hinge_axis": "local Z (column axis); origin on the column axis at the top of the fixed flange ring",
+            "flap_open_deg": 90.0,
+            "flap_open_direction_from_above": "counter-clockwise",
+            "flap_note": "Rest pose: arm along +X. A pillar jib slews about 270 degrees; 90 is the viewer demo angle. The hoist, chain and hook are children and slew with it."
+          }
+        },
+        {
+          "name": "JB_ArmTrack",
+          "render_class": "separate",
+          "origin": [
+            0.0,
+            0.0,
+            4.2
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "flap_parent_object": "JB_Arm"
+          },
+          "parent": "JB_Arm"
+        },
+        {
+          "name": "JB_ArmCollar",
+          "render_class": "separate",
+          "origin": [
+            0.0,
+            0.0,
+            4.2
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "flap_parent_object": "JB_Arm"
+          },
+          "parent": "JB_Arm"
+        },
+        {
+          "name": "JB_ArmLugs",
+          "render_class": "separate",
+          "origin": [
+            0.0,
+            0.0,
+            4.2
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "flap_parent_object": "JB_Arm"
+          },
+          "parent": "JB_Arm"
+        },
+        {
+          "name": "JB_ArmStrut",
+          "render_class": "separate",
+          "origin": [
+            0.0,
+            0.0,
+            4.2
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "flap_parent_object": "JB_Arm"
+          },
+          "parent": "JB_Arm"
+        },
+        {
+          "name": "JB_ArmStrutPins",
+          "render_class": "separate",
+          "origin": [
+            0.0,
+            0.0,
+            4.2
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "flap_parent_object": "JB_Arm"
+          },
+          "parent": "JB_Arm"
+        },
+        {
+          "name": "JB_ArmStrutBracket",
+          "render_class": "separate",
+          "origin": [
+            0.0,
+            0.0,
+            4.2
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "flap_parent_object": "JB_Arm"
+          },
+          "parent": "JB_Arm"
+        },
+        {
+          "name": "JB_ArmSlewGearbox",
+          "render_class": "separate",
+          "origin": [
+            0.0,
+            0.0,
+            4.2
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "flap_parent_object": "JB_Arm"
+          },
+          "parent": "JB_Arm"
+        },
+        {
+          "name": "JB_ArmSlewMotor",
+          "render_class": "separate",
+          "origin": [
+            0.0,
+            0.0,
+            4.2
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "flap_parent_object": "JB_Arm"
+          },
+          "parent": "JB_Arm"
+        },
+        {
+          "name": "JB_ArmEndStop",
+          "render_class": "separate",
+          "origin": [
+            0.0,
+            0.0,
+            4.2
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "flap_parent_object": "JB_Arm"
+          },
+          "parent": "JB_Arm"
+        },
+        {
+          "name": "JB_ArmLight",
+          "render_class": "emissive",
+          "origin": [
+            0.0,
+            0.0,
+            4.2
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "flap_parent_object": "JB_Arm"
+          },
+          "parent": "JB_Arm"
+        },
+        {
+          "name": "JB_Hoist",
+          "render_class": "separate",
+          "origin": [
+            4.3,
+            0.0,
+            4.62
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local X",
+            "slide_open_m": -1.55,
+            "slide_note": "Rest pose 4.3 m out along the arm. Runs on the lower track between the strut bracket (about 2.6 m) and the end stop (about 5.7 m); child of JB_Arm.",
+            "flap_parent_object": "JB_Arm"
+          },
+          "parent": "JB_Arm"
+        },
+        {
+          "name": "JB_HoistWheels",
+          "render_class": "separate",
+          "origin": [
+            4.3,
+            0.0,
+            4.62
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "JB_Hoist"
+          },
+          "parent": "JB_Hoist"
+        },
+        {
+          "name": "JB_HoistHanger",
+          "render_class": "separate",
+          "origin": [
+            4.3,
+            0.0,
+            4.62
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "JB_Hoist"
+          },
+          "parent": "JB_Hoist"
+        },
+        {
+          "name": "JB_HoistBody",
+          "render_class": "separate",
+          "origin": [
+            4.3,
+            0.0,
+            4.62
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "JB_Hoist"
+          },
+          "parent": "JB_Hoist"
+        },
+        {
+          "name": "JB_HoistEndCaps",
+          "render_class": "separate",
+          "origin": [
+            4.3,
+            0.0,
+            4.62
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "JB_Hoist"
+          },
+          "parent": "JB_Hoist"
+        },
+        {
+          "name": "JB_HoistChainGuide",
+          "render_class": "separate",
+          "origin": [
+            4.3,
+            0.0,
+            4.62
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "JB_Hoist"
+          },
+          "parent": "JB_Hoist"
+        },
+        {
+          "name": "JB_HoistPendantBracket",
+          "render_class": "separate",
+          "origin": [
+            4.3,
+            0.0,
+            4.62
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "JB_Hoist"
+          },
+          "parent": "JB_Hoist"
+        },
+        {
+          "name": "JB_HoistPendantCable",
+          "render_class": "separate",
+          "origin": [
+            4.3,
+            0.0,
+            4.62
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "JB_Hoist"
+          },
+          "parent": "JB_Hoist"
+        },
+        {
+          "name": "JB_HoistPendant",
+          "render_class": "separate",
+          "origin": [
+            4.3,
+            0.0,
+            4.62
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "JB_Hoist"
+          },
+          "parent": "JB_Hoist"
+        },
+        {
+          "name": "JB_HoistPendantButtons",
+          "render_class": "separate",
+          "origin": [
+            4.3,
+            0.0,
+            4.62
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "JB_Hoist"
+          },
+          "parent": "JB_Hoist"
+        },
+        {
+          "name": "JB_HoistPendantEStop",
+          "render_class": "separate",
+          "origin": [
+            4.3,
+            0.0,
+            4.62
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "JB_Hoist"
+          },
+          "parent": "JB_Hoist"
+        },
+        {
+          "name": "JB_HoistChain",
+          "render_class": "separate",
+          "origin": [
+            4.3,
+            0.0,
+            3.5
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "JB_Hoist"
+          },
+          "parent": "JB_Hoist"
+        },
+        {
+          "name": "JB_Hook",
+          "render_class": "separate",
+          "origin": [
+            4.3,
+            0.0,
+            2.62
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local Z",
+            "slide_hoist_m": -1.5,
+            "slide_note": "Rest pose raised. Hoist travel, not an open motion: lowers by up to 1.5 m to about 0.8 m above the floor while JB_HoistChain scales with it. Child of JB_Hoist.",
+            "slide_parent_object": "JB_Hoist"
+          },
+          "parent": "JB_Hoist"
+        },
+        {
+          "name": "JB_HookSteel",
+          "render_class": "separate",
+          "origin": [
+            4.3,
+            0.0,
+            2.62
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_parent_object": "JB_Hook"
+          },
+          "parent": "JB_Hook"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_jib-frame",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-frame_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_jib_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-frame_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-frame_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_jib_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_jib-metal",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-metal_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_jib_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-metal_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-metal_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_jib_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_jib-light",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [],
+          "factors": {
+            "base_color": [
+              0.6724,
+              0.9131,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.42,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_color": [
+              0.6724,
+              0.9131,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 2.0
+          }
+        },
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_jib-shell",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-shell_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_jib_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-shell_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-shell_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_jib_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_jib-flange",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-flange_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_jib_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-flange_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-flange_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_jib_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_jib-hazard",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-hazard_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_jib_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-hazard_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-hazard_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_jib_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_jib-pad",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-pad_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_jib_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-pad_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-pad_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_jib_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_jib-estop",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-estop_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_jib_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-estop_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-estop_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_jib_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-hangar-crane-equipment-kit_jib-chain",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-chain_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_jib_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-chain_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit-chain_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-hangar-crane-equipment-kit_jib_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "preview": "Previews/sf-hangar-crane-equipment-kit_jib.png"
+    }
+  ],
+  "assemblies": [
+    {
+      "id": "gantry-on-rails",
+      "name": "gantry crane on 12 m of rail",
+      "coordinates": "fbx",
+      "triangles": 10344,
+      "instances": [
+        {
+          "piece": "gantry",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "rail",
+          "position": [
+            -10.0,
+            0.0,
+            6.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "rail",
+          "position": [
+            -10.0,
+            0.0,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "rail",
+          "position": [
+            10.0,
+            0.0,
+            6.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "rail",
+          "position": [
+            10.0,
+            0.0,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        }
+      ],
+      "preview": "Previews/Assemblies/sf-hangar-crane-equipment-kit_gantry-on-rails.png"
+    }
+  ]
+}

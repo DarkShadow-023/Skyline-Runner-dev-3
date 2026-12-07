@@ -1,0 +1,2140 @@
+{
+  "schema_version": "2.5",
+  "kind": "kit",
+  "asset_id": "sf-transit-vehicle-kit",
+  "version": "v001",
+  "units": "meters",
+  "axis_forward": "-Z",
+  "axis_up": "Y",
+  "axis_conversion": "baked",
+  "coordinates": "blender_world_z_up",
+  "normal_map": "OpenGL (+Y)",
+  "orm_layout": "R=AO, G=Roughness, B=Metallic",
+  "texture_naming": "Textures/T_<model | library material>[-<set>]_<type>; <type> is the last _ token",
+  "textures": [
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-accent_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-accent_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-accent_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-body_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-body_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-body_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-dark_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-dark_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-dark_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-floor_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-floor_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-floor_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-interior_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-interior_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-interior_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-pole_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-pole_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-pole_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-roof_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-roof_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-roof_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-seat_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-seat_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-seat_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-skirt_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-skirt_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-skirt_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-underframe_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-underframe_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-underframe_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-vent_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-vent_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit-vent_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit_lead-car-T-DestDisplay_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit_lead-car-T-Emissive_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    }
+  ],
+  "preview": "Previews/sf-transit-vehicle-kit.png",
+  "pieces": [
+    {
+      "id": "lead-car",
+      "file": "sf-transit-vehicle-kit_lead-car.fbx",
+      "triangles": 9964,
+      "children": [
+        {
+          "name": "LC_DoorR1a",
+          "render_class": "separate",
+          "origin": [
+            1.347,
+            -1.2765,
+            1.94
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local Y (along the car side, into the wall pocket)",
+            "slide_open_m": -0.62,
+            "slide_note": "Pocket door leaf: slides along the car side into the body wall; rest pose closed."
+          }
+        },
+        {
+          "name": "LC_DoorR1b",
+          "render_class": "separate",
+          "origin": [
+            1.347,
+            -0.6235,
+            1.94
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local Y (along the car side, into the wall pocket)",
+            "slide_open_m": 0.62,
+            "slide_note": "Pocket door leaf: slides along the car side into the body wall; rest pose closed."
+          }
+        },
+        {
+          "name": "LC_DoorR2a",
+          "render_class": "separate",
+          "origin": [
+            1.347,
+            3.3235,
+            1.94
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local Y (along the car side, into the wall pocket)",
+            "slide_open_m": -0.62,
+            "slide_note": "Pocket door leaf: slides along the car side into the body wall; rest pose closed."
+          }
+        },
+        {
+          "name": "LC_DoorR2b",
+          "render_class": "separate",
+          "origin": [
+            1.347,
+            3.9765,
+            1.94
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local Y (along the car side, into the wall pocket)",
+            "slide_open_m": 0.62,
+            "slide_note": "Pocket door leaf: slides along the car side into the body wall; rest pose closed."
+          }
+        },
+        {
+          "name": "LC_DoorL1a",
+          "render_class": "separate",
+          "origin": [
+            -1.347,
+            -1.2765,
+            1.94
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local Y (along the car side, into the wall pocket)",
+            "slide_open_m": -0.62,
+            "slide_note": "Pocket door leaf: slides along the car side into the body wall; rest pose closed."
+          }
+        },
+        {
+          "name": "LC_DoorL1b",
+          "render_class": "separate",
+          "origin": [
+            -1.347,
+            -0.6235,
+            1.94
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local Y (along the car side, into the wall pocket)",
+            "slide_open_m": 0.62,
+            "slide_note": "Pocket door leaf: slides along the car side into the body wall; rest pose closed."
+          }
+        },
+        {
+          "name": "LC_DoorL2a",
+          "render_class": "separate",
+          "origin": [
+            -1.347,
+            3.3235,
+            1.94
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local Y (along the car side, into the wall pocket)",
+            "slide_open_m": -0.62,
+            "slide_note": "Pocket door leaf: slides along the car side into the body wall; rest pose closed."
+          }
+        },
+        {
+          "name": "LC_DoorL2b",
+          "render_class": "separate",
+          "origin": [
+            -1.347,
+            3.9765,
+            1.94
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local Y (along the car side, into the wall pocket)",
+            "slide_open_m": 0.62,
+            "slide_note": "Pocket door leaf: slides along the car side into the body wall; rest pose closed."
+          }
+        },
+        {
+          "name": "LC_EndDoorBa",
+          "render_class": "separate",
+          "origin": [
+            -0.245,
+            6.86,
+            2.0
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local X (sideways, into the end wall)",
+            "slide_open_m": -0.47,
+            "slide_note": "Gangway end door leaf: slides sideways into the end wall; rest pose closed."
+          }
+        },
+        {
+          "name": "LC_EndDoorBb",
+          "render_class": "separate",
+          "origin": [
+            0.245,
+            6.86,
+            2.0
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local X (sideways, into the end wall)",
+            "slide_open_m": 0.47,
+            "slide_note": "Gangway end door leaf: slides sideways into the end wall; rest pose closed."
+          }
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_sf-transit-vehicle-kit_lead-car-body",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-body_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-body_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-body_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_lead-car-interior",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-interior_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-interior_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-interior_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_lead-car-GlassDark",
+          "route": "custom",
+          "render_class": "transparent",
+          "alpha_mode": "BLEND",
+          "double_sided": true,
+          "textures": [],
+          "factors": {
+            "base_color": [
+              0.023,
+              0.034,
+              0.051,
+              1.0
+            ],
+            "roughness": 0.05,
+            "metallic": 0.0,
+            "alpha": 0.55,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_lead-car-T-DestDisplay",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car-T-DestDisplay_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car-T-DestDisplay_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.25,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 1.4
+          }
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_lead-car-T-Emissive",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car-T-Emissive_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car-T-Emissive_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.3,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 3.0
+          }
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_lead-car-dark",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-dark_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-dark_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-dark_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_lead-car-skirt",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-skirt_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-skirt_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-skirt_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_lead-car-accent",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-accent_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-accent_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-accent_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_lead-car-underframe",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-underframe_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-underframe_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-underframe_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_lead-car-roof",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-roof_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-roof_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-roof_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_lead-car-vent",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-vent_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-vent_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-vent_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_lead-car-seat",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-seat_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-seat_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-seat_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_lead-car-floor",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-floor_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-floor_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-floor_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_lead-car-pole",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-pole_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-pole_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-pole_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "preview": "Previews/sf-transit-vehicle-kit_lead-car.png"
+    },
+    {
+      "id": "intermediate-car",
+      "file": "sf-transit-vehicle-kit_intermediate-car.fbx",
+      "triangles": 7134,
+      "children": [
+        {
+          "name": "MC_DoorR1a",
+          "render_class": "separate",
+          "origin": [
+            1.347,
+            -2.9265,
+            1.94
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local Y (along the car side, into the wall pocket)",
+            "slide_open_m": -0.62,
+            "slide_note": "Pocket door leaf: slides along the car side into the body wall; rest pose closed."
+          }
+        },
+        {
+          "name": "MC_DoorR1b",
+          "render_class": "separate",
+          "origin": [
+            1.347,
+            -2.2735,
+            1.94
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local Y (along the car side, into the wall pocket)",
+            "slide_open_m": 0.62,
+            "slide_note": "Pocket door leaf: slides along the car side into the body wall; rest pose closed."
+          }
+        },
+        {
+          "name": "MC_DoorR2a",
+          "render_class": "separate",
+          "origin": [
+            1.347,
+            2.2735,
+            1.94
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local Y (along the car side, into the wall pocket)",
+            "slide_open_m": -0.62,
+            "slide_note": "Pocket door leaf: slides along the car side into the body wall; rest pose closed."
+          }
+        },
+        {
+          "name": "MC_DoorR2b",
+          "render_class": "separate",
+          "origin": [
+            1.347,
+            2.9265,
+            1.94
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local Y (along the car side, into the wall pocket)",
+            "slide_open_m": 0.62,
+            "slide_note": "Pocket door leaf: slides along the car side into the body wall; rest pose closed."
+          }
+        },
+        {
+          "name": "MC_DoorL1a",
+          "render_class": "separate",
+          "origin": [
+            -1.347,
+            -2.9265,
+            1.94
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local Y (along the car side, into the wall pocket)",
+            "slide_open_m": -0.62,
+            "slide_note": "Pocket door leaf: slides along the car side into the body wall; rest pose closed."
+          }
+        },
+        {
+          "name": "MC_DoorL1b",
+          "render_class": "separate",
+          "origin": [
+            -1.347,
+            -2.2735,
+            1.94
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local Y (along the car side, into the wall pocket)",
+            "slide_open_m": 0.62,
+            "slide_note": "Pocket door leaf: slides along the car side into the body wall; rest pose closed."
+          }
+        },
+        {
+          "name": "MC_DoorL2a",
+          "render_class": "separate",
+          "origin": [
+            -1.347,
+            2.2735,
+            1.94
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local Y (along the car side, into the wall pocket)",
+            "slide_open_m": -0.62,
+            "slide_note": "Pocket door leaf: slides along the car side into the body wall; rest pose closed."
+          }
+        },
+        {
+          "name": "MC_DoorL2b",
+          "render_class": "separate",
+          "origin": [
+            -1.347,
+            2.9265,
+            1.94
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local Y (along the car side, into the wall pocket)",
+            "slide_open_m": 0.62,
+            "slide_note": "Pocket door leaf: slides along the car side into the body wall; rest pose closed."
+          }
+        },
+        {
+          "name": "MC_EndDoorBa",
+          "render_class": "separate",
+          "origin": [
+            -0.245,
+            6.16,
+            2.0
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local X (sideways, into the end wall)",
+            "slide_open_m": -0.47,
+            "slide_note": "Gangway end door leaf: slides sideways into the end wall; rest pose closed."
+          }
+        },
+        {
+          "name": "MC_EndDoorBb",
+          "render_class": "separate",
+          "origin": [
+            0.245,
+            6.16,
+            2.0
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local X (sideways, into the end wall)",
+            "slide_open_m": 0.47,
+            "slide_note": "Gangway end door leaf: slides sideways into the end wall; rest pose closed."
+          }
+        },
+        {
+          "name": "MC_EndDoorFa",
+          "render_class": "separate",
+          "origin": [
+            -0.245,
+            -6.16,
+            2.0
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local X (sideways, into the end wall)",
+            "slide_open_m": -0.47,
+            "slide_note": "Gangway end door leaf: slides sideways into the end wall; rest pose closed."
+          }
+        },
+        {
+          "name": "MC_EndDoorFb",
+          "render_class": "separate",
+          "origin": [
+            0.245,
+            -6.16,
+            2.0
+          ],
+          "rotation_euler_deg": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "articulation": {
+            "slide_axis": "local X (sideways, into the end wall)",
+            "slide_open_m": 0.47,
+            "slide_note": "Gangway end door leaf: slides sideways into the end wall; rest pose closed."
+          }
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_sf-transit-vehicle-kit_intermediate-car-body",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-body_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-body_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-body_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_intermediate-car-interior",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-interior_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-interior_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-interior_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_intermediate-car-GlassDark",
+          "route": "custom",
+          "render_class": "transparent",
+          "alpha_mode": "BLEND",
+          "double_sided": true,
+          "textures": [],
+          "factors": {
+            "base_color": [
+              0.023,
+              0.034,
+              0.051,
+              1.0
+            ],
+            "roughness": 0.05,
+            "metallic": 0.0,
+            "alpha": 0.55,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_intermediate-car-T-DestDisplay",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car-T-DestDisplay_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car-T-DestDisplay_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.25,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 1.4
+          }
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_intermediate-car-T-Emissive",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car-T-Emissive_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_lead-car-T-Emissive_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.3,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 3.0
+          }
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_intermediate-car-dark",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-dark_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-dark_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-dark_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_intermediate-car-skirt",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-skirt_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-skirt_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-skirt_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_intermediate-car-accent",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-accent_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-accent_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-accent_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_intermediate-car-underframe",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-underframe_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-underframe_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-underframe_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_intermediate-car-roof",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-roof_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-roof_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-roof_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_intermediate-car-vent",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-vent_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-vent_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-vent_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_intermediate-car-floor",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-floor_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-floor_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-floor_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_intermediate-car-seat",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-seat_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-seat_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-seat_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_sf-transit-vehicle-kit_intermediate-car-pole",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-pole_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-pole_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_sf-transit-vehicle-kit-pole_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_sf-transit-vehicle-kit_intermediate-car_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "preview": "Previews/sf-transit-vehicle-kit_intermediate-car.png"
+    }
+  ]
+}

@@ -1,0 +1,560 @@
+{
+  "schema_version": "2.5",
+  "kind": "kit",
+  "asset_id": "cyber-vending-machine-kit",
+  "version": "v001",
+  "units": "meters",
+  "axis_forward": "-Z",
+  "axis_up": "Y",
+  "axis_conversion": "baked",
+  "coordinates": "blender_world_z_up",
+  "normal_map": "OpenGL (+Y)",
+  "orm_layout": "R=AO, G=Roughness, B=Metallic",
+  "texture_naming": "Textures/T_<model | library material>[-<set>]_<type>; <type> is the last _ token",
+  "textures": [
+    {
+      "file": "Textures/T_cyber-vending-machine-kit_drink-art_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-vending-machine-kit_drink-payment_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-vending-machine-kit_drink_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-vending-machine-kit_drink_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_cyber-vending-machine-kit_food-art_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-vending-machine-kit_food-payment_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-vending-machine-kit_food_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-vending-machine-kit_food_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_cyber-vending-machine-kit_portrait-screen-art_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-vending-machine-kit_portrait-screen-payment_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-vending-machine-kit_portrait-screen_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-vending-machine-kit_portrait-screen_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_cyber-vending-machine-kit_waste-bin_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_cyber-vending-machine-kit_waste-bin_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    }
+  ],
+  "preview": "Previews/cyber-vending-machine-kit.png",
+  "pieces": [
+    {
+      "id": "drink",
+      "file": "cyber-vending-machine-kit_drink.fbx",
+      "triangles": 1064,
+      "children": [
+        {
+          "name": "CVD_PaymentScreen",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CVD_LED_L",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CVD_LED_R",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CVD_ProductWindow",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_cyber-vending-machine-kit_drink",
+          "route": "prop",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_drink_BaseColor.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_drink_ORM.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_cyber-vending-machine-kit_drink-payment",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_drink-payment_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_drink-payment_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.16,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 1.4
+          }
+        },
+        {
+          "name": "M_cyber-vending-machine-kit_drink-led-L",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [],
+          "factors": {
+            "base_color": [
+              0.02,
+              0.62,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.28,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_color": [
+              0.02,
+              0.62,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 3.0
+          }
+        },
+        {
+          "name": "M_cyber-vending-machine-kit_drink-art",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_drink-art_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_drink-art_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.16,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 1.4
+          }
+        }
+      ],
+      "preview": "Previews/cyber-vending-machine-kit_drink.png"
+    },
+    {
+      "id": "food",
+      "file": "cyber-vending-machine-kit_food.fbx",
+      "triangles": 1028,
+      "children": [
+        {
+          "name": "CVF_PaymentScreen",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CVF_LED_L",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CVF_LED_R",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CVF_ProductWindow",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_cyber-vending-machine-kit_food",
+          "route": "prop",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_food_BaseColor.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_food_ORM.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_cyber-vending-machine-kit_food-payment",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_food-payment_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_food-payment_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.16,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 1.4
+          }
+        },
+        {
+          "name": "M_cyber-vending-machine-kit_food-led-L",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [],
+          "factors": {
+            "base_color": [
+              0.02,
+              0.62,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.28,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_color": [
+              0.02,
+              0.62,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 3.0
+          }
+        },
+        {
+          "name": "M_cyber-vending-machine-kit_food-art",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_food-art_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_food-art_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.16,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 1.4
+          }
+        }
+      ],
+      "preview": "Previews/cyber-vending-machine-kit_food.png"
+    },
+    {
+      "id": "portrait-screen",
+      "file": "cyber-vending-machine-kit_portrait-screen.fbx",
+      "triangles": 864,
+      "children": [
+        {
+          "name": "CVS_PaymentScreen",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CVS_LED_L",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CVS_LED_R",
+          "render_class": "emissive"
+        },
+        {
+          "name": "CVS_PortraitScreen",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_cyber-vending-machine-kit_portrait-screen",
+          "route": "prop",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_portrait-screen_BaseColor.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_portrait-screen_ORM.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_cyber-vending-machine-kit_portrait-screen-payment",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_portrait-screen-payment_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_portrait-screen-payment_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.16,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 1.4
+          }
+        },
+        {
+          "name": "M_cyber-vending-machine-kit_portrait-screen-led-L",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [],
+          "factors": {
+            "base_color": [
+              0.02,
+              0.62,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.28,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_color": [
+              0.02,
+              0.62,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 3.0
+          }
+        },
+        {
+          "name": "M_cyber-vending-machine-kit_portrait-screen-art",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_portrait-screen-art_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_portrait-screen-art_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.16,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 1.4
+          }
+        }
+      ],
+      "preview": "Previews/cyber-vending-machine-kit_portrait-screen.png"
+    },
+    {
+      "id": "waste-bin",
+      "file": "cyber-vending-machine-kit_waste-bin.fbx",
+      "triangles": 440,
+      "children": [],
+      "materials": [
+        {
+          "name": "M_cyber-vending-machine-kit_waste-bin",
+          "route": "prop",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_waste-bin_BaseColor.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "file": "Textures/T_cyber-vending-machine-kit_waste-bin_ORM.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        }
+      ],
+      "preview": "Previews/cyber-vending-machine-kit_waste-bin.png"
+    }
+  ]
+}

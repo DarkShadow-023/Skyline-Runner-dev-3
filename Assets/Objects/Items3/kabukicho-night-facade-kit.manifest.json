@@ -1,0 +1,2533 @@
+{
+  "schema_version": "2.5",
+  "kind": "kit",
+  "asset_id": "kabukicho-night-facade-kit",
+  "version": "v001",
+  "units": "meters",
+  "axis_forward": "-Z",
+  "axis_up": "Y",
+  "axis_conversion": "baked",
+  "coordinates": "blender_world_z_up",
+  "normal_map": "OpenGL (+Y)",
+  "orm_layout": "R=AO, G=Roughness, B=Metallic",
+  "texture_naming": "Textures/T_<model | library material>[-<set>]_<type>; <type> is the last _ token",
+  "textures": [
+    {
+      "file": "Textures/T_building-roll-shutter-zinc-gray-weathered_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_building-roll-shutter-zinc-gray-weathered_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_building-roll-shutter-zinc-gray-weathered_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_concrete-cast-pale_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_concrete-cast-pale_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_concrete-cast-pale_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_ground-floor-Artwork-ground-floor-DisplaySet_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_ground-floor-Lamps-GF_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_ground-floor-Lamps-GF_Emission.png",
+      "type": "Emission",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_ground-floor_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_ground-floor_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_left-tower-cap_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_left-tower-cap_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_left-tower-segment-Artwork-VL-Main_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_left-tower-segment-Lamps-VL_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_left-tower-segment-Lamps-VL_Emission.png",
+      "type": "Emission",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_left-tower-segment_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_left-tower-segment_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_right-tower-crown-Artwork-VRC-Crown_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_right-tower-crown_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_right-tower-crown_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_right-tower-segment-Artwork-right-tower-segment-DisplaySet_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_right-tower-segment-Lamps-VR_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_right-tower-segment-Lamps-VR_Emission.png",
+      "type": "Emission",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_right-tower-segment_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_right-tower-segment_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_roof_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_roof_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_shutter-curtain-closed_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_shutter-curtain-closed_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_upper-lightbox-floor-Artwork-upper-lightbox-floor-DisplaySet_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_upper-lightbox-floor-Lamps-UL_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_upper-lightbox-floor-Lamps-UL_Emission.png",
+      "type": "Emission",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_upper-lightbox-floor_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_upper-lightbox-floor_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor-Artwork-upper-neon-floor-DisplaySet_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor-Lamps-UN_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor-Lamps-UN_Emission.png",
+      "type": "Emission",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor_UniqueAO.png",
+      "type": "UniqueAO",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor_UniqueGrime.png",
+      "type": "UniqueGrime",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_shopfront-aluminum_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_shopfront-aluminum_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_vending-black-plastic_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_vending-black-plastic_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_vending-painted-metal_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_vending-painted-metal_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_wall-spray-tile-headcut-beige_BaseColor.png",
+      "type": "BaseColor",
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Textures/T_wall-spray-tile-headcut-beige_Normal.png",
+      "type": "Normal",
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Textures/T_wall-spray-tile-headcut-beige_ORM.png",
+      "type": "ORM",
+      "colorspace": "Non-Color"
+    }
+  ],
+  "preview": "Previews/kabukicho-night-facade-kit.png",
+  "pieces": [
+    {
+      "id": "ground-floor",
+      "file": "kabukicho-night-facade-kit_ground-floor.fbx",
+      "triangles": 1008,
+      "children": [
+        {
+          "name": "GF_StairDownlight",
+          "render_class": "emissive"
+        },
+        {
+          "name": "GF_EntranceSign_Face",
+          "render_class": "emissive"
+        },
+        {
+          "name": "GF_ShopGlass",
+          "render_class": "transparent"
+        },
+        {
+          "name": "GF_ShopGlow",
+          "render_class": "emissive"
+        },
+        {
+          "name": "GF_FasciaSign_Face",
+          "render_class": "emissive"
+        },
+        {
+          "name": "GF_FasciaNeon",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_kabukicho-night-facade-kit_ground-floor-concrete",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_ground-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_ground-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_ground-floor-tile",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_wall-spray-tile-headcut-beige_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_ground-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_wall-spray-tile-headcut-beige_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_wall-spray-tile-headcut-beige_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_ground-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.832,
+            0.813,
+            0.854
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_ground-floor-dark-paint",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_ground-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_ground-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.231,
+            0.234,
+            0.245
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_ground-floor-aluminium",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_ground-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_ground-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_ground-floor-void",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-black-plastic_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_ground-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-black-plastic_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_ground-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_ground-floor-Lamps-GF",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_kabukicho-night-facade-kit_ground-floor-Lamps-GF_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_kabukicho-night-facade-kit_ground-floor-Lamps-GF_Emission.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.3,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 6.0
+          }
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_ground-floor-Artwork-ground-floor-DisplaySet",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_ground-floor-Artwork-ground-floor-DisplaySet_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_ground-floor-Artwork-ground-floor-DisplaySet_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.3,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 2.5
+          }
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_ground-floor-GlassClear",
+          "route": "custom",
+          "render_class": "transparent",
+          "alpha_mode": "BLEND",
+          "double_sided": true,
+          "textures": [],
+          "factors": {
+            "base_color": [
+              0.45,
+              0.55,
+              0.6,
+              1.0
+            ],
+            "roughness": 0.05,
+            "metallic": 0.0,
+            "alpha": 0.3,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_ground-floor-roll-shutter",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_building-roll-shutter-zinc-gray-weathered_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_ground-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_building-roll-shutter-zinc-gray-weathered_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_building-roll-shutter-zinc-gray-weathered_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_ground-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "preview": "Previews/kabukicho-night-facade-kit_ground-floor.png"
+    },
+    {
+      "id": "shutter-curtain-closed",
+      "file": "kabukicho-night-facade-kit_shutter-curtain-closed.fbx",
+      "triangles": 672,
+      "children": [],
+      "materials": [
+        {
+          "name": "M_kabukicho-night-facade-kit_shutter-curtain-closed-roll-shutter",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_building-roll-shutter-zinc-gray-weathered_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_shutter-curtain-closed_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_building-roll-shutter-zinc-gray-weathered_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_building-roll-shutter-zinc-gray-weathered_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_shutter-curtain-closed_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_shutter-curtain-closed-aluminium",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_shutter-curtain-closed_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_shutter-curtain-closed_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "preview": "Previews/kabukicho-night-facade-kit_shutter-curtain-closed.png"
+    },
+    {
+      "id": "upper-lightbox-floor",
+      "file": "kabukicho-night-facade-kit_upper-lightbox-floor.fbx",
+      "triangles": 276,
+      "children": [
+        {
+          "name": "UL_Glass",
+          "render_class": "transparent"
+        },
+        {
+          "name": "UL_RoomGlow",
+          "render_class": "emissive"
+        },
+        {
+          "name": "UL_BandSign_Face",
+          "render_class": "emissive"
+        },
+        {
+          "name": "UL_WindowSign_Face",
+          "render_class": "emissive"
+        },
+        {
+          "name": "UL_WallSign_Face",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_kabukicho-night-facade-kit_upper-lightbox-floor-concrete",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-lightbox-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-lightbox-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_upper-lightbox-floor-tile",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_wall-spray-tile-headcut-beige_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-lightbox-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_wall-spray-tile-headcut-beige_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_wall-spray-tile-headcut-beige_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-lightbox-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.832,
+            0.813,
+            0.854
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_upper-lightbox-floor-dark-paint",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-lightbox-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-lightbox-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.231,
+            0.234,
+            0.245
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_upper-lightbox-floor-aluminium",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-lightbox-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-lightbox-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_upper-lightbox-floor-GlassClear",
+          "route": "custom",
+          "render_class": "transparent",
+          "alpha_mode": "BLEND",
+          "double_sided": true,
+          "textures": [],
+          "factors": {
+            "base_color": [
+              0.45,
+              0.55,
+              0.6,
+              1.0
+            ],
+            "roughness": 0.05,
+            "metallic": 0.0,
+            "alpha": 0.3,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_upper-lightbox-floor-Lamps-UL",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-lightbox-floor-Lamps-UL_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-lightbox-floor-Lamps-UL_Emission.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.3,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 1.0
+          }
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_upper-lightbox-floor-Artwork-upper-lightbox-floor-DisplaySet",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-lightbox-floor-Artwork-upper-lightbox-floor-DisplaySet_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-lightbox-floor-Artwork-upper-lightbox-floor-DisplaySet_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.3,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 2.5
+          }
+        }
+      ],
+      "preview": "Previews/kabukicho-night-facade-kit_upper-lightbox-floor.png"
+    },
+    {
+      "id": "upper-neon-floor",
+      "file": "kabukicho-night-facade-kit_upper-neon-floor.fbx",
+      "triangles": 552,
+      "children": [
+        {
+          "name": "UN_Glass",
+          "render_class": "transparent"
+        },
+        {
+          "name": "UN_RoomGlow",
+          "render_class": "emissive"
+        },
+        {
+          "name": "UN_BandPanel_Face",
+          "render_class": "emissive"
+        },
+        {
+          "name": "UN_BandNeon",
+          "render_class": "emissive"
+        },
+        {
+          "name": "UN_WindowSign_Face",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_kabukicho-night-facade-kit_upper-neon-floor-concrete",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_upper-neon-floor-tile",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_wall-spray-tile-headcut-beige_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_wall-spray-tile-headcut-beige_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_wall-spray-tile-headcut-beige_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.832,
+            0.813,
+            0.854
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_upper-neon-floor-dark-paint",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.231,
+            0.234,
+            0.245
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_upper-neon-floor-aluminium",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_upper-neon-floor-GlassClear",
+          "route": "custom",
+          "render_class": "transparent",
+          "alpha_mode": "BLEND",
+          "double_sided": true,
+          "textures": [],
+          "factors": {
+            "base_color": [
+              0.45,
+              0.55,
+              0.6,
+              1.0
+            ],
+            "roughness": 0.05,
+            "metallic": 0.0,
+            "alpha": 0.3,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          }
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_upper-neon-floor-Lamps-UN",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor-Lamps-UN_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor-Lamps-UN_Emission.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.3,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 6.0
+          }
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_upper-neon-floor-Artwork-upper-neon-floor-DisplaySet",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor-Artwork-upper-neon-floor-DisplaySet_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor-Artwork-upper-neon-floor-DisplaySet_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.3,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 2.5
+          }
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_upper-neon-floor-ivory-paint",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor_UniqueGrime.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_upper-neon-floor_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.38,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.98,
+            0.96,
+            0.89
+          ]
+        }
+      ],
+      "preview": "Previews/kabukicho-night-facade-kit_upper-neon-floor.png"
+    },
+    {
+      "id": "roof",
+      "file": "kabukicho-night-facade-kit_roof.fbx",
+      "triangles": 336,
+      "children": [],
+      "materials": [
+        {
+          "name": "M_kabukicho-night-facade-kit_roof-tile",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_wall-spray-tile-headcut-beige_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_roof_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_wall-spray-tile-headcut-beige_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_wall-spray-tile-headcut-beige_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_roof_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.832,
+            0.813,
+            0.854
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_roof-concrete",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_roof_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_ORM.png"
+            },
+            {
+              "type": "Normal",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_concrete-cast-pale_Normal.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_roof_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_roof-aluminium",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_roof_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_shopfront-aluminum_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_roof_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "preview": "Previews/kabukicho-night-facade-kit_roof.png"
+    },
+    {
+      "id": "right-tower-segment",
+      "file": "kabukicho-night-facade-kit_right-tower-segment.fbx",
+      "triangles": 252,
+      "children": [
+        {
+          "name": "VR_FaceW",
+          "render_class": "emissive"
+        },
+        {
+          "name": "VR_FaceE",
+          "render_class": "emissive"
+        },
+        {
+          "name": "VR_Neon",
+          "render_class": "emissive"
+        },
+        {
+          "name": "VR_TagFaceW",
+          "render_class": "emissive"
+        },
+        {
+          "name": "VR_TagFaceE",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_kabukicho-night-facade-kit_right-tower-segment-dark-paint",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_right-tower-segment_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_right-tower-segment_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.231,
+            0.234,
+            0.245
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_right-tower-segment-Artwork-right-tower-segment-DisplaySet",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_right-tower-segment-Artwork-right-tower-segment-DisplaySet_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_right-tower-segment-Artwork-right-tower-segment-DisplaySet_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.3,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 2.5
+          }
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_right-tower-segment-Lamps-VR",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_kabukicho-night-facade-kit_right-tower-segment-Lamps-VR_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_kabukicho-night-facade-kit_right-tower-segment-Lamps-VR_Emission.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.3,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 6.0
+          }
+        }
+      ],
+      "preview": "Previews/kabukicho-night-facade-kit_right-tower-segment.png"
+    },
+    {
+      "id": "right-tower-crown",
+      "file": "kabukicho-night-facade-kit_right-tower-crown.fbx",
+      "triangles": 96,
+      "children": [
+        {
+          "name": "VRC_CrownFaceW",
+          "render_class": "emissive"
+        },
+        {
+          "name": "VRC_CrownFaceE",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_kabukicho-night-facade-kit_right-tower-crown-dark-paint",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_right-tower-crown_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_right-tower-crown_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.231,
+            0.234,
+            0.245
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_right-tower-crown-Artwork-VRC-Crown",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_right-tower-crown-Artwork-VRC-Crown_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_right-tower-crown-Artwork-VRC-Crown_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.3,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 3.0
+          }
+        }
+      ],
+      "preview": "Previews/kabukicho-night-facade-kit_right-tower-crown.png"
+    },
+    {
+      "id": "left-tower-segment",
+      "file": "kabukicho-night-facade-kit_left-tower-segment.fbx",
+      "triangles": 204,
+      "children": [
+        {
+          "name": "VL_FaceW",
+          "render_class": "emissive"
+        },
+        {
+          "name": "VL_FaceE",
+          "render_class": "emissive"
+        },
+        {
+          "name": "VL_Neon",
+          "render_class": "emissive"
+        }
+      ],
+      "materials": [
+        {
+          "name": "M_kabukicho-night-facade-kit_left-tower-segment-dark-paint",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_left-tower-segment_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_left-tower-segment_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.231,
+            0.234,
+            0.245
+          ]
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_left-tower-segment-Artwork-VL-Main",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_left-tower-segment-Artwork-VL-Main_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_left-tower-segment-Artwork-VL-Main_BaseColor.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.3,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 2.5
+          }
+        },
+        {
+          "name": "M_kabukicho-night-facade-kit_left-tower-segment-Lamps-VL",
+          "route": "custom",
+          "render_class": "emissive",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_kabukicho-night-facade-kit_left-tower-segment-Lamps-VL_BaseColor.png"
+            },
+            {
+              "type": "Emission",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_kabukicho-night-facade-kit_left-tower-segment-Lamps-VL_Emission.png"
+            }
+          ],
+          "factors": {
+            "roughness": 0.3,
+            "metallic": 0.0,
+            "alpha": 1.0,
+            "emission_strength": 6.0
+          }
+        }
+      ],
+      "preview": "Previews/kabukicho-night-facade-kit_left-tower-segment.png"
+    },
+    {
+      "id": "left-tower-cap",
+      "file": "kabukicho-night-facade-kit_left-tower-cap.fbx",
+      "triangles": 60,
+      "children": [],
+      "materials": [
+        {
+          "name": "M_kabukicho-night-facade-kit_left-tower-cap-dark-paint",
+          "route": "building",
+          "render_class": "opaque",
+          "alpha_mode": "OPAQUE",
+          "double_sided": true,
+          "textures": [
+            {
+              "type": "BaseColor",
+              "uv": 0,
+              "colorspace": "sRGB",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_BaseColor.png"
+            },
+            {
+              "type": "UniqueGrime",
+              "uv": 1,
+              "colorspace": "sRGB",
+              "wrap": "clamp",
+              "file": "Textures/T_kabukicho-night-facade-kit_left-tower-cap_UniqueGrime.png"
+            },
+            {
+              "type": "ORM",
+              "uv": 0,
+              "colorspace": "Non-Color",
+              "wrap": "repeat",
+              "file": "Textures/T_vending-painted-metal_ORM.png"
+            },
+            {
+              "type": "UniqueAO",
+              "uv": 1,
+              "colorspace": "Non-Color",
+              "wrap": "clamp",
+              "channel": "R",
+              "file": "Textures/T_kabukicho-night-facade-kit_left-tower-cap_UniqueAO.png"
+            }
+          ],
+          "factors": {
+            "alpha": 1.0,
+            "emission_color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emission_strength": 0.0
+          },
+          "tint": [
+            0.231,
+            0.234,
+            0.245
+          ]
+        }
+      ],
+      "preview": "Previews/kabukicho-night-facade-kit_left-tower-cap.png"
+    }
+  ],
+  "assemblies": [
+    {
+      "id": "kabuki-6f-shop-open",
+      "name": "Review building A: 6 storeys (ground floor, lightbox and neon floors alternating, roof), shop open, right and left sign towers with crown and cap, 5.30 m wide",
+      "coordinates": "fbx",
+      "triangles": 5712,
+      "instances": [
+        {
+          "piece": "ground-floor",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "upper-lightbox-floor",
+          "position": [
+            0.0,
+            3.6,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "left-tower-segment",
+          "position": [
+            0.125,
+            3.65,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "right-tower-segment",
+          "position": [
+            5.1,
+            3.65,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "upper-neon-floor",
+          "position": [
+            0.0,
+            6.6,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "left-tower-segment",
+          "position": [
+            0.125,
+            6.652,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "right-tower-segment",
+          "position": [
+            5.1,
+            6.652,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "upper-lightbox-floor",
+          "position": [
+            0.0,
+            9.6,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "left-tower-segment",
+          "position": [
+            0.125,
+            9.652,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "right-tower-segment",
+          "position": [
+            5.1,
+            9.652,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "upper-neon-floor",
+          "position": [
+            0.0,
+            12.6,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "left-tower-segment",
+          "position": [
+            0.125,
+            12.652,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "right-tower-segment",
+          "position": [
+            5.1,
+            12.652,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "upper-lightbox-floor",
+          "position": [
+            0.0,
+            15.6,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "left-tower-segment",
+          "position": [
+            0.125,
+            15.652,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "right-tower-segment",
+          "position": [
+            5.1,
+            15.652,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "roof",
+          "position": [
+            0.0,
+            18.6,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "left-tower-cap",
+          "position": [
+            0.125,
+            18.65,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "right-tower-crown",
+          "position": [
+            5.1,
+            18.65,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        }
+      ],
+      "preview": "Previews/Assemblies/kabukicho-night-facade-kit_kabuki-6f-shop-open.png"
+    },
+    {
+      "id": "kabuki-5f-shutter-closed",
+      "name": "Review building B: 5 storeys (ground floor with the closed roll-up shutter, neon and lightbox floors alternating, roof), right and left sign towers with crown and cap, 5.30 m wide; written with explicit positions so the front-left corner is the origin",
+      "coordinates": "fbx",
+      "triangles": 5652,
+      "instances": [
+        {
+          "piece": "ground-floor",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "shutter-curtain-closed",
+          "position": [
+            3.2,
+            0.0,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "upper-neon-floor",
+          "position": [
+            0.0,
+            3.6,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "left-tower-segment",
+          "position": [
+            0.125,
+            3.65,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "right-tower-segment",
+          "position": [
+            5.1,
+            3.65,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "upper-lightbox-floor",
+          "position": [
+            0.0,
+            6.6,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "left-tower-segment",
+          "position": [
+            0.125,
+            6.65,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "right-tower-segment",
+          "position": [
+            5.1,
+            6.65,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "upper-neon-floor",
+          "position": [
+            0.0,
+            9.6,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "left-tower-segment",
+          "position": [
+            0.125,
+            9.65,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "right-tower-segment",
+          "position": [
+            5.1,
+            9.65,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "upper-lightbox-floor",
+          "position": [
+            0.0,
+            12.6,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "left-tower-segment",
+          "position": [
+            0.125,
+            12.65,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "right-tower-segment",
+          "position": [
+            5.1,
+            12.65,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "roof",
+          "position": [
+            0.0,
+            15.6,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "left-tower-cap",
+          "position": [
+            0.125,
+            15.65,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        },
+        {
+          "piece": "right-tower-crown",
+          "position": [
+            5.1,
+            15.65,
+            0.1
+          ],
+          "yaw_deg": 0.0
+        }
+      ],
+      "preview": "Previews/Assemblies/kabukicho-night-facade-kit_kabuki-5f-shutter-closed.png"
+    }
+  ]
+}
