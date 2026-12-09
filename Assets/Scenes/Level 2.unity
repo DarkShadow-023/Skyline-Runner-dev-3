@@ -8229,7 +8229,7 @@ MonoBehaviour:
   interactKey: 101
   deliveredObject: {fileID: 901548950}
   deliveredMessage: {fileID: 1399535372}
-  nextLevelName: Level 2
+  nextLevelName: Level3
   delayBeforeNextLevel: 3
 --- !u!1001 &349095878
 PrefabInstance:
